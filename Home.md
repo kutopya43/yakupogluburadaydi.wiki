@@ -1,15 +1,11 @@
-Güney girişi
+Yörük bölgesi
 - Beşikkaya
-- Aksu
-
-Yörük Muhiti
 - Özbek Cami
 - Özbek aralığı
 
 Maltepe
 - Harman
 - Spor Caddesi
-- Spor Meydanı
 - Müderris
 
 Ahırardı
@@ -22,7 +18,7 @@ Zeryen
 - Zeryen
 
 Güney tepesi
-- Behdi Çayı
+- Mecidiye
 - İki Kuyular
 - Hıdırlık
 
@@ -32,19 +28,22 @@ Güney mahalleler
 - Hatuniye
 
 Saray
-- Kışlaönü
 - Saray
 - Çamlıbahçe
 - Yeşil Cami
+
+Behdi Çayı
+- Behdi Çayı
+- Kışlaönü
 - Taşköprü
 
 Doğu yakası
 - Balıklı
 - Meydan
-- Yıldırım Bayezid
 - Şehreküstü
 
 Çayır
+- Yıldırım Bayezid
 - Musalla
 - Çayır
 
@@ -52,12 +51,11 @@ Küçük Çarşı
 - Ali Paşa
 - Bandım çıkmazı
 - Karagöz
-- Kapan
 
 Külliye
+- Kapan
 - Gökşadırvan
 - Ulu Cami
-- Şengül
 
 Kale
 - Hisar
@@ -70,11 +68,14 @@ Kurşunlu
 - Testiciler
 
 Sultanbağı
-- Sultan bağları
-- Defterdar
-- Soğuk Çeşme
-- Kırklar
 - Ahi Arslan
+- Defterdar
+- Şengül
+
+Güllüdere
+- Soğuk Çeşme
+- Sultan bağları
+- Kırklar
 
 Çarşı
 - Kazasker
@@ -89,11 +90,10 @@ Kuzey bölgesi
 
 Batı tepesi
 - Ahi Evran
-- Cedit
-- Hisa kahvesi
+- Hisar kahvesi
 - Aşağı Hisar
 
 Batı bölgesi
 - Lala
 - Nallı Medrese
-- Yeni mahalle
+- Cedit
