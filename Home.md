@@ -35,7 +35,7 @@ Saray
 Behdi Çayı
 - Behdi Çayı
 - Kışlaönü
-- Taşköprü
+- [Taşköprü](https://github.com/kutopya43/yakupogluburadaydi/wiki/Ta%C5%9Fk%C3%B6pr%C3%BC)
 
 Doğu yakası
 - Balıklı
